@@ -108,10 +108,4 @@ numpy
 └── README.md
 ```
 
-## Status
 
-This is a research prototype developed for coursework/experimentation purposes. Model checkpoints and dataset are not bundled with the repository and must be sourced/trained independently.
-
-## License
-
-Specify a license (e.g., MIT) if you intend to share this project publicly.
